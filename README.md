@@ -1,2 +1,5 @@
-# appsbylena.github.io
-Apps by Lena – öffentliche Website und kostenlose Lernmaterialien.
+# Apps by Lena
+
+Official public website and free learning materials for the Raupe apps.
+
+https://appsbylena.github.io/
